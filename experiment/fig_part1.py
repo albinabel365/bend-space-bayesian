@@ -102,7 +102,7 @@ for a in [(0, 1), (0, 0), (1, 0), (1, 1)]:
 # separating plane: -2 q1 - 2 q2 + q3 - 1 = 0  ->  q3 = 1 + 2 q1 + 2 q2 - small ; draw at q3 = 0.5 + 2q1 + 2q2
 g = np.linspace(0, 1, 10); G1, G2 = np.meshgrid(g, g); Z3 = 0.5 + 1.2 * (G1 + G2)
 Z3 = np.where(Z3 <= 1.1, Z3, np.nan)
-ax.text(0, 0, 1.3, "the nice corner (no, no, yes)", color=NICE, fontweight="bold", ha="left", fontsize=9.5)
+ax.text(0, 0, 0.62, "the nice corner\n(no, no, yes)", color=NICE, fontweight="bold", ha="center", fontsize=9.5)
 ax.set_xlabel("Q1 too hot?"); ax.set_ylabel("Q2 too cold?"); ax.set_zlabel("Q3 enough water?")
 ax.set_xticks([0, 1]); ax.set_yticks([0, 1]); ax.set_zticks([0, 1])
 ax.view_init(22, -58)
